@@ -62,6 +62,18 @@ The dataset contains aggregated pharmacy reimbursement and prescription utilizat
 | Managed care reimbursement share | 82.40% |
 | Analytical record inclusion rate | 51.29% |
 
+## Tableau Dashboard
+
+The following dashboard summarizes the findings from
+the five business questions using Tableau.
+
+The dashboard provides an overview of pharmacy
+reimbursement, prescription utilization, quarterly
+trends, high-reimbursement medications, and Medicaid
+program comparisons.
+
+![Medicaid Pharmacy Spending Dashboard](dashboards/medicaid_pharmacy_dashboard.png)
+
 The analysis identified an increase in reported pharmacy reimbursement throughout 2024, with the largest quarterly increase occurring during the third quarter.
 
 Humira (CF), Ozempic, and Biktarvy were the three medications with the highest reported reimbursement. However, medications with high total reimbursement did not necessarily have the highest reimbursement per prescription.
