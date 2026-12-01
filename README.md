@@ -191,7 +191,7 @@ Business Recommendation:
 Establish quarterly financial monitoring to identify significant changes in pharmacy reimbursement. Investigate medication mix, prescription utilization, reimbursement per prescription, and Medicaid program changes to better understand spending trends and support financial forecasting.
 
 
-## **Question 5: How does pharmacy reimbursement and prescription utilization differ between Medicaid program types?**
+### **Question 5: How does pharmacy reimbursement and prescription utilization differ between Medicaid program types?**
 SQL Techniques: INNER JOIN, ON, table aliases, primary keys, SUM, GROUP BY, and calculated metrics.
 
 Findings:
@@ -216,8 +216,7 @@ Prioritize managed care financial monitoring due to its substantial share of ove
 
 
 
-Overall Business Recommendations
-
+**Overall Business Recommendations**
 Establish recurring financial monitoring using total reimbursement, prescription utilization, and average reimbursement per prescription as key performance indicators.
 
 Prioritize monitoring medications that account for the highest pharmacy reimbursement.
@@ -289,6 +288,7 @@ Using NULLIF to prevent division-by-zero errors.
 A LEFT JOIN validation query is also provided to identify any utilization codes without a corresponding lookup-table record.
 
 ## **Data Limitations**
+
 Approximately 48.71% of records were excluded from the primary analysis because reimbursement or prescription values were unavailable. Therefore, the findings represent the reported observations included in the analysis rather than necessarily all North Carolina Medicaid pharmacy expenditures.
 
 The dataset contains aggregated pharmacy utilization records rather than individual patient-level claims. As a result, the analysis cannot evaluate individual patient behavior, clinical outcomes, medication adherence, or treatment effectiveness.
@@ -296,26 +296,10 @@ The dataset contains aggregated pharmacy utilization records rather than individ
 
 Average reimbursement per prescription may also be influenced by differences in medication strength, formulation, quantity, and treatment requirements.
 
-Additionally, the analysis focuses on North Carolina during 2024, limiting its generalizability to other states and reporting periods.
+Additionally, the analysis focuses on North Carolina during 2024, limiting its scope to other states and reporting periods.
 
 This analysis is descriptive and does not establish causal relationships between prescription utilization, reimbursement, and program characteristics.
 
-
-## **Dashboard**
-
-An interactive Tableau dashboard is being developed to communicate the findings from the five business questions.
-
-The dashboard includes planned visualizations for:
-
-Executive summary KPIs
-
-Top 10 medications by total reimbursement
-
-Top 10 medications by average reimbursement per prescription
-
-Quarterly reimbursement trends
-
-Medicaid program reimbursement comparison
 
 
 ## **Conclusion**
