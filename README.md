@@ -72,7 +72,8 @@ reimbursement, prescription utilization, quarterly
 trends, high-reimbursement medications, and Medicaid
 program comparisons.
 
-![Medicaid Pharmacy Spending Dashboard](dashboards/medicaid_pharmacy_dashboard.png)
+<img width="2398" height="1998" alt="Medicaid Pharmacy Spending Dashboard" src="https://github.com/user-attachments/assets/ce1c6373-7b4d-4634-991f-dcd1e5d0a00c" />
+
 
 The analysis identified an increase in reported pharmacy reimbursement throughout 2024, with the largest quarterly increase occurring during the third quarter.
 
