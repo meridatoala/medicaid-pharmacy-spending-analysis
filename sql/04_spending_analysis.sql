@@ -1,12 +1,18 @@
---create view--
-CREATE OR REPLACE VIEW medicaid_2024 AS
+-- step 4 business analysis
+-- the objective of this analysis is to identify trends, prescription utilization data, 
+-- and potential opportunies for financial monitoring. 
+-- SQL aggregate functions, calculated metrics, JOINS, window functions, and CTES were used 
+-- to answer the five questions--
+
+--create view-- analytical view created to apply consistent filtering for all questions
+CREATE OR REPLACE VIEW medicaid_2024 AS 
 SELECT *
 FROM medicaid_nc_clean
 WHERE year = 2024
 AND total_amount_reimbursed IS NOT NULL
 AND number_of_prescriptions IS NOT NULL;
 
--- create a mediciad program lookup table -- establish database relationship
+-- create a mediciad program lookup table --  with primary key to support relational analysis
   CREATE TABLE IF NOT EXISTS medicaid_programs (
     utilization_type VARCHAR(4) PRIMARY KEY,
     program_name VARCHAR(50) NOT NULL
@@ -104,4 +110,9 @@ LEFT JOIN medicaid_programs p
     ON m.utilization_type = p.utilization_type
 WHERE p.utilization_type IS NULL;
 
-
+-- Outcome -- 
+-- the analysis identified  approximately $3.53 billion in reporrted reimbursement 
+-- across 19.82 million prescriptions, with an avg reimbursement amount of $178.27 per prescription.
+-- the analysis also identified high reimbursment medications, quarterly spending trends, and differences
+-- between Medicaid program types --
+-- results exported into csv files for visualization and reporting in Tableau
