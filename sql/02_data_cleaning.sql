@@ -1,7 +1,7 @@
 --Filter Data to North Carolina --
 CREATE TABLE medicaid_nc_clean AS
 SELECT
-    TRIM(utilization_type) AS utilization_type,
+    TRIM(utilization_type) AS utilization_type, -- trim function removes spaces from both ends of a text string or specific characters  
     TRIM(state) AS state,
     TRIM(ndc) AS ndc,
     TRIM(product_name) AS product_name,
@@ -42,3 +42,5 @@ SELECT
 
 FROM medicaid_raw
 WHERE UPPER(TRIM(state)) = 'NC';
+
+-- 
